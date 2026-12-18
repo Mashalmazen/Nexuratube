@@ -9,9 +9,7 @@
 	<a href="README-ar.md">العربية</a>
 </div>
 
-<h3 align="center">
-	NexuraTube is a free and open source video/audio downloader using yt-dlp for Android 7.0 and above.
-</h3>
+NexuraTube is a free and open-source video and audio downloader for Android (7.0 and above), powered by `yt-dlp`, with a modern Material You interface.
 <h4 align="center">
 	Designed and Developed by Mashal Mazen Al-Hodali
 </h4>
